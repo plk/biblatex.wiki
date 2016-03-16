@@ -1,4 +1,4 @@
-The BibLaTeX Wiki is maintained at SF:
+Please take this brief biblatex survey to help future development:
 
-  http://sourceforge.net/apps/mediawiki/biblatex/index.php?title=Main_Page
+[https://www.surveymonkey.com/r/X2FWPNR](https://www.surveymonkey.com/r/X2FWPNR)
 
