@@ -1,4 +1,3 @@
-[TOC]
 
 # Checklist for submiting a new lbx file
 
