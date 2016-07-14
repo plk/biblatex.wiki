@@ -108,4 +108,4 @@ detailed and mostly of interest to style authors:
 
   Integer datatypes no longer need padding or literal fallbacks in the
   sorting scheme definitions since they are now sorted properly as
-  integers. Such datatype changes only impact sorting.
+  integers. Such datatype changes only effect sorting.
