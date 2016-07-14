@@ -88,7 +88,7 @@ detailed and mostly of interest to style authors:
 - *INCOMPATIBLE CHANGE* The ~singletitle~ option no longer considers the
   presence of labeltitle if labelname does not exist. This has always been
   potentially confusing. For several versions now, there has been a
-  separate test and option for labeltitle called "uniquetitle".
+  separate test and option for labeltitle called ~uniquetitle~.
 - *INCOMPATIBLE CHANGE* The ~sortgiveninits~ option has been deprecated and
   the functionality generalised. It is replaced by the "inits" option to
   ~\namepart~ in ~\DeclareSortingNamekeyScheme~. Any nameparts may now
