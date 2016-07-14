@@ -18,7 +18,7 @@ Biber version 2.6 is required for biblatex 3.5
   update your templates if necessary. This is one of the last changes
   needed to fully generalise name handling.
 
-** Date input and output
+** Enhanced Date/Time support
 Major enhancements to the dates parsed by biblatex and the output formats
 available. Biblatex now supports [[http://www.loc.gov/standards/datetime/pre-submission.html][EDTF]] level 0 and 1. This is an enhanced
 ISO8601v2004 format suitable for bibliographic data. The new support is a
