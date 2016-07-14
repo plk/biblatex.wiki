@@ -49,7 +49,7 @@ detailed and mostly of interest to style authors:
   when printing citations in authoryear styles, see the enhanced
   ~cite:labelyear+extrayear~ macros in any of the default authoryear
   styles.
-- The ~labelyear~ field was inconsistently implemented and in fact could
+- *INCOMPATIBLE CHANGE* The ~labelyear~ field was inconsistently implemented and in fact could
   sometimes contain a date range which made handling it rather difficult.
   It is now guaranteed to contain only one year, when it is a copy of an
   existing datepart field found by ~\DeclareLabeldate~ (~labelyear~ can
