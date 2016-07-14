@@ -1,3 +1,6 @@
+#+OPTIONS: toc:2
+#+TOC: headlines 2
+
 * RELEASE NOTES FOR VERSION 3.5
 ** Requirements
 Biber version 2.6 is required for biblatex 3.5
@@ -17,7 +20,6 @@ Biber version 2.6 is required for biblatex 3.5
   It is too complex to provide backwards compat for this, sorry - please
   update your templates if necessary. This is one of the last changes
   needed to fully generalise name handling.
-
 
 ** Date input and output
 Major enhancements to the dates parsed by biblatex and the output formats
@@ -46,7 +48,7 @@ detailed and mostly of interest to style authors:
   routine for citations in the default authoryear styles. If you wish to
   take advantage of the new date features like circa, uncertainty and eras,
   when printing citations in authoryear styles, see the enhanced
-  ~cite:labelyear+extrayear~ macro in any of the default authoryear
+  ~cite:labelyear+extrayear~ macros in any of the default authoryear
   styles.
 - The ~labelyear~ field was inconsistently implemented and in fact could
   sometimes contain a date range which made handling it rather difficult.
@@ -81,7 +83,7 @@ detailed and mostly of interest to style authors:
   macros. Please use the new name. The old one will issue a deprecation warning.
 
 ** Misc changes
-- *INCOMPATIBLE CHANGE* The ~singletitle~ option no longer considers the
+- *INCOMPATIBLE CHANGE* The 'singletitle' option no longer considers the
   presence of labeltitle if labelname does not exist. This has always been
   potentially confusing. For several versions now, there has been a
   separate test and option for labeltitle called "uniquetitle".
