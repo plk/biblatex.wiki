@@ -46,7 +46,7 @@ detailed and mostly of interest to style authors:
   routine for citations in the default authoryear styles. If you wish to
   take advantage of the new date features like circa, uncertainty and eras,
   when printing citations in authoryear styles, see the enhanced
-  ~cite:labelyear+extrayear~ macros in any of the default authoryear
+  ~cite:labelyear+extrayear~ macro in any of the default authoryear
   styles.
 - The ~labelyear~ field was inconsistently implemented and in fact could
   sometimes contain a date range which made handling it rather difficult.
