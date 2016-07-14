@@ -81,7 +81,7 @@ detailed and mostly of interest to style authors:
   macros. Please use the new name. The old one will issue a deprecation warning.
 
 ** Misc changes
-- *INCOMPATIBLE CHANGE* The 'singletitle' option no longer considers the
+- *INCOMPATIBLE CHANGE* The ~singletitle~ option no longer considers the
   presence of labeltitle if labelname does not exist. This has always been
   potentially confusing. For several versions now, there has been a
   separate test and option for labeltitle called "uniquetitle".
