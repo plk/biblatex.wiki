@@ -1,6 +1,3 @@
-#+OPTIONS: toc:2
-#+TOC: headlines 2
-
 * RELEASE NOTES FOR VERSION 3.5
 ** Requirements
 Biber version 2.6 is required for biblatex 3.5
