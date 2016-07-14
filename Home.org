@@ -32,6 +32,8 @@ manual and its changelog for details of usage. The new date format
 functionality is backwards compatible. The following changes are more
 detailed and mostly of interest to style authors:
 
+- The ~iso8601~ date output format is now called ~edtf~. The old name will
+  automatically use ~edtf~ and issue a deprecation warning.
 - ~\bibdatedash~ is now ~\bibdaterangesep~ as this name is more
   informative and more descriptive of how it is actually used. A backwards
   compat alias is provided.
@@ -80,6 +82,9 @@ detailed and mostly of interest to style authors:
   macros. Please use the new name. The old one will issue a deprecation warning.
 
 ** Misc changes
+- The experimental RIS format support is no longer available as it was
+  rarely used and made biber maintenance more complicated. RIS is a very
+  primitive format and not much use anyway.
 - *INCOMPATIBLE CHANGE* The 'singletitle' option no longer considers the
   presence of labeltitle if labelname does not exist. This has always been
   potentially confusing. For several versions now, there has been a
@@ -108,3 +113,5 @@ detailed and mostly of interest to style authors:
   Integer datatypes no longer need padding or literal fallbacks in the
   sorting scheme definitions since they are now sorted properly as
   integers. Such datatype changes only effect sorting.
+
+
