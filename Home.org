@@ -93,6 +93,9 @@ Biber version 2.8 is required for biblatex 3.8
   anything about the bibmacros that have now changed.
   Style developers are invited to have a look at the changes and
   to get inspired to offer full EDTF format for their styles as well.
+- Note that in future, EDTF will be deprecated by the next version of
+  ISO8601 which will incorporate EDTF. When this is ratified, we will
+  change biblatex/biber to be ISO8601 compliant to the new standard.
 
 ** Misc changes
 - The initialisation code for ~\usedriver~ can now be modified via
