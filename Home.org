@@ -12,7 +12,7 @@ Biber version 2.8 is required for biblatex 3.8
    which allows complete control over all aspects of name usage. See the comments in the enhanced ~93-nameparts.tex~ 
    example file.
 ** ~extrayear~ is now ~extradate~ and the information used to track this can be customised
-- The new ~\DeclareExtradate~ command allows users to track authoryear
+  The new ~\DeclareExtradate~ command allows users to track authoryear
   disambiguation in arbitrary ways now, for example allowing disambiguation
   at month or day level instead of just year. See the PDF doc for details.
 ** Command/option naming changes
