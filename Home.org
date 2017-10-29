@@ -1,37 +1,68 @@
 * RELEASE NOTES FOR VERSION 3.8
 ** Requirements
 Biber version 2.8 is required for biblatex 3.8
+
 ** Bugfix for CLDR sorting issues
    Some CLDR sort tailoring was broken in version 2.7. This was due to an invisible
    Unicode::Collate library change which was not noticed until after 2.7 was released and is fixed in version 2.8.
-** Name handling enhancements
-   Name handling is now fully generalised to cover arbitrary name parts. The final few pieces have been completed to allow
-   fully customisable name handling, allowing for better internationalisation. The code for name uniqueness
-   calculation and label generation for names is now fully abstracted: templates created with ~\DeclareUniquenameTemplate~ 
-   and ~\DeclareLabelalphaNameTemplate~ may now be specified at per-refcontext, per-entry, per-namelist and per-name scope,
-   which allows complete control over all aspects of name usage. See the comments in the enhanced ~93-nameparts.tex~ 
-   example file.
-** ~extrayear~ is now ~extradate~ and the information used to track this can be customised
-  The new ~\DeclareExtradate~ command allows users to track authoryear
-  disambiguation in arbitrary ways now, for example allowing disambiguation
-  at month or day level instead of just year. See the PDF doc for details.
-** Command/option naming changes
-   In order to standardise terminology, some commands and options have dropped the "scheme" naming convention and switched to "template". The changes are backwards compatible and deprecation warnings are in place.
+
+** In order to standardise terminology, some commands and options have dropped the "scheme" naming convention and switched to "template"
 - ~\DeclareSortingScheme~ is now ~\DeclareSortingTemplate~
 - ~\DeclareSortingNamekeyScheme~ is now ~\DeclareSortingNamekeyTemplate~
 - The "sortingnamekeyscheme" option is now "sortingnamekeytemplate"
+
 ** ~\DeclareLabelalphaNameTemplate~ no longer has entrytype scope
 - *INCOMPATIBLE CHANGE* The optional first argument to
-  \DeclareLabelalphaNameTemplate was previously an entrytype but is now an
-  arbitrary template name, as with \DeclareUniquenameTemplate. This is to
+  ~\DeclareLabelalphaNameTemplate~ was previously an entrytype but is now an
+  arbitrary template name, as with ~\DeclareUniquenameTemplate~. This is to
   allow multiple definitions which can be referred to at different scopes.
   It is unlikely that anyone used this with entrytype scope anyway.
+
 ** ~origlanguage~ is now a list instead of a field.
 - *INCOMPATIBLE CHANGE* Since this is mostly used to generate localisation strings like
   'Translated from the <language>' via the internal macros ~lbx@lfromlang~
   and ~\lbx@sfromlang~, users and style authors should not see any
   differences. However, if your style prints ~origlanguage~ directly using
   ~\printfield~, this will need to be changed to ~\printlist~.
+
+** Name handling enhancements
+- Name handling is now fully generalised to cover arbitrary name parts.
+  The final few pieces have been completed to allow fully customisable
+  name handling, allowing for better internationalisation. The code for
+  name uniqueness calculation and label generation for names is now fully
+  abstracted: templates created with ~\DeclareUniquenameTemplate~ and
+  ~\DeclareLabelalphaNameTemplate~ may now be specified at per-refcontext,
+  per-entry, per-namelist and per-name scope, which allows complete
+  control over all aspects of name usage. See the comments in the enhanced
+  ~93-nameparts.tex~ example file.
+
+** ~extrayear~ is now ~extradate~ and the information used to track this can be customised
+- ~extrayear~ is called ~extradate~ now. Limited backwards compatibility is
+  in place to allow a smooth transition, but style developers should use the new name.
+- The new \DeclareExtradate command allows users to track authoryear
+  disambiguation in arbitrary ways now, for example allowing disambiguation
+  at month or day level instead of just year. See the PDF doc for details.
+- Some bibmacros from the ~authoryear~ style family were renamed,
+  ~cite:labelyear+extrayear~ becomes ~cite:labeldate+extradate~,
+  ~cite:extrayear~ is ~cite:extradate~ now, and ~date+extrayear~
+  is ~date+extradate~. Some backwards compatibility code is present,
+  but developers should make sure their code works as expected.
+
+** Date formatting
+- The ~mergedate~ output has been restored to its earlier form,
+  it has also been extended to cover all EDTF date parts.
+  In order to facilitate this, a few date-related tests were introduced
+  ~\iflabeldateisdate~, ~\ifdatehasyearonlyprecision~, ~\ifdatehastime~
+  and ~\ifdateshavedifferentprecision~.
+- The ~authoryear~ citation styles now use ~\printlabeldateextra~
+  instead of ~\printfield{labelyear}\printfield{extrayear}~.
+  This should have no consequences for end users (except that
+  dates in citations and bibliography don't differ any more -
+  previously there were subtle differences when many EDTF features
+  were used), but style developers should check if they assume
+  anything about the bibmacros that have now changed.
+  Style developers are invited to have a look at the changes and
+  to get inspired to offer full EDTF format for their styles as well.
 
 ** Set handling
 - Static entry sets used to have the behaviour that when citing a member of
@@ -53,6 +84,7 @@ Biber version 2.8 is required for biblatex 3.8
   in the order given in the data source.
 - The ~alphabetic~ style family now also supports the ~subentry~
   option.
+
 ** Localisation and styles
 - Styles which supply their own location strings in .lbx files typically
   use \DeclareLanguageMapping to map a document language to the supplied
@@ -101,25 +133,6 @@ Biber version 2.8 is required for biblatex 3.8
   The starred version ~\DeclareDelimAlias*~ is local to the
   specified contexts.
 
-** Date formatting
-- The ~mergedate~ output has been restored to its earlier form,
-  it has also been extended to cover all EDTF date parts.
-  In order to facilitate this, a few date-related tests were introduced
-  ~\iflabeldateisdate~, ~\ifdatehasyearonlyprecision~, ~\ifdatehastime~
-  and ~\ifdateshavedifferentprecision~.
-- The ~authoryear~ citation styles now use ~\printlabeldateextra~
-  instead of ~\printfield{labelyear}\printfield{extrayear}~.
-  This should have no consequences for end users (except that
-  dates in citations and bibliography don't differ any more -
-  previously there were subtle differences when many EDTF features
-  were used), but style developers should check if they assume
-  anything about the bibmacros that have now changed.
-  Style developers are invited to have a look at the changes and
-  to get inspired to offer full EDTF format for their styles as well.
-- Note that in future, EDTF will be deprecated by the next version of
-  ISO8601 which will incorporate EDTF. When this is ratified, we will
-  change biblatex/biber to be ISO8601 compliant to the new standard.
-
 ** Misc changes
 - The initialisation code for ~\usedriver~ can now be modified via
   ~\AtUsedriver~, the code can be executed with ~\UseUsedriverHook~.
@@ -132,7 +145,13 @@ Biber version 2.8 is required for biblatex 3.8
 - ~\mkpagetotal~ now has its own bibstrings ~<pagination>total(s)~
   Previously it relied on the ~<pagination>(s)~ bibstrings.
 - ~sortyear~ is now a literal field and not an integer.
+- The ~etextools~ package is now officially incompatible.
 - ~bidi~-support for footnotes was improved.
 - ~\ifentryseen~, ~\ifentryinbib~, ~\ifentrycategory~
   and ~\ifentrykeyword~ can now be used outside of
   ~biblatex~ macros directly in the document.
+- ~\letbibmacro~ can be used to create bibmacro aliases as if
+  using ~\let~.
+- ~\DeprecateFieldWithReplacement~, ~\DeprecateListWithReplacement~
+  and ~\DeprecateNameWithReplacement~ can be used to deprecate a field,
+  name or list and replace it with a new one.
