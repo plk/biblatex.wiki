@@ -151,7 +151,7 @@ Biber version 2.8 is required for biblatex 3.8
   set members, the member data is used along with some labelling data
   injected from the set parent. This means that things like
   `\citeauthor{somesetmember}` now give the expected results.
-  *PLEASE NOTE* that this means that citing sets directly in default styles *not*
+  **INCOMPATIBLE CHANGE: PLEASE NOTE** that this means that citing sets directly in default styles *not*
   based on labels (`authoryear`, `authortitle`, `verbose` etc.) will result
   in blank citations as it is not envisaged that sets are useful in such
   styles.
