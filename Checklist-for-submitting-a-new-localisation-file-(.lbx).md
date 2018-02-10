@@ -1,33 +1,33 @@
 
-# Checklist for submiting a new lbx file
+# Checklist for submitting a new `.lbx` file
 
-This checklist explains what needs to be done to add support for a new language to Biblatex. Essentially, supporting a new language requires an lbx file for the language. 
+This checklist explains what needs to be done to add support for a new language to Biblatex. Essentially, supporting a new language requires an `.lbx` file for the language. 
 
 ## Encoding
 
-lbx files must be encoded in Ascii (using TeX commands for accents if required) or UTF-8. If possible, Ascii is preferable because any Ascii file is also a valid UTF-8 file, making the lbx file more versatile. 
+`.lbx` files must be encoded in ASCII (using TeX commands for accents if required) or UTF-8. If possible, ASCII is preferable because any ASCII file is also a valid UTF-8 file, making the lbx file more versatile. 
 
 ## Bibliography Strings
 
-Use one of the lbx files which ship with Biblatex as a template. Note that the translations in english.lbx and german.lbx are the reference translations. Other lbx files may be incomplete. Proceed as follows: 
+Use one of the `.lbx` files which ship with Biblatex as a template. Note that the translations in `english.lbx` and `german.lbx` are the reference translations. Other `.lbx` files may be incomplete. Proceed as follows: 
 
   1. Copy the existing file and rename it. Use the babel language identifier of the language as the file name. 
-  2. Remove the \DeclareBibliographyExtras and \UndeclareBibliographyExtras parts (for the time being, see below for explanation.) 
-  3. Translate the \DeclareBibliographyStrings part. Note the following: 
-    * When using english.lbx as a template, remove the \finalandcomma macros from the translations. This is only required to support both British and American English in one file. Other modules should either place or omit a comma, depending on the language. 
-    * Abbreviated strings must use "\adddot" or ".\isdot" at the end of the string because Biblatex's punctuation tracker distringuishes periods and abbreviation dots. 
-      * If the language uses "\frenchspacing", only the final abbreviation dot must be marked as such. \adddot or \isdot is optional in the middle of the string. 
-      * If the language uses "\nonfrenchspacing", all abbreviation dots must be marked as such. 
+  2. Remove the `\DeclareBibliographyExtras` and `\UndeclareBibliographyExtras` parts (for the time being, see below for explanation).
+  3. Translate the `\DeclareBibliographyStrings` part. Note the following: 
+    * When using `english.lbx` as a template, remove the `\finalandcomma` macros from the translations. This is only required to support both British and American English in one file. Other modules should either place or omit a comma, depending on the language. 
+    * Abbreviated strings must use `\adddot` or `.\isdot` at the end of the string because Biblatex's punctuation tracker distinguishes periods and abbreviation dots. 
+      * If the language uses `\frenchspacing`, only the final abbreviation dot must be marked as such. `\adddot` or `\isdot` is optional in the middle of the string. 
+      * If the language uses `\nonfrenchspacing`, all abbreviation dots must be marked as such. 
 
 ## Bibliography Extras
 
-Adding bibliography extras requires more in-depth knowledge of Biblatex's localization modules. It is usually best if you go over the checklist below and send the answers to the Biblatex developers along with the translations; i.e., you translate the \DeclareBibliographyStrings part but omit \DeclareBibliographyExtras. 
+Adding bibliography extras requires more in-depth knowledge of Biblatex's localization modules. It is usually best if you go over the checklist below and send the answers to the Biblatex developers along with the translations; i.e., you translate the `\DeclareBibliographyStrings` part but omit `\DeclareBibliographyExtras`. 
 
   1. What kind of dash do you use in number ranges like "35-50"? 
-    * \textendash? \textemdash? hyphen? 
+    * `\textendash`? `\textemdash`? hyphen? 
     * Are there any spaces around the dash? 
   2. What kind of dash do you use in date ranges like "1st January-3rd February 2009"? 
-    * \textendash? \textemdash? hyphen? 
+    * `\textendash`? `\textemdash`? hyphen? 
     * Are there any spaces around the dash? 
   3. In lists and enumerations, do you add a comma in addition to connectors like "and"? Examples: 
     * UK English: "apples, oranges** and **cherries" 
@@ -48,5 +48,5 @@ Adding bibliography extras requires more in-depth knowledge of Biblatex's locali
     * German: day.month.year = 31.01.2009 
     * Swedish: year-month-day = 2009-01-31 
   9. After which punctuation marks do you capitalize a word? Examples: 
-    * after ".&nbsp;! ?" (English = package default) 
-    * after ".&nbsp;: !&nbsp;?" (German) 
+    * after ". ! ?" (English = package default) 
+    * after ". : ! ?" (German) 
