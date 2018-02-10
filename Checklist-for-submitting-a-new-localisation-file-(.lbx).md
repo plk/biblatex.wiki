@@ -24,29 +24,33 @@ Use one of the `.lbx` files which ship with Biblatex as a template. Note that th
 Adding bibliography extras requires more in-depth knowledge of Biblatex's localization modules. It is usually best if you go over the checklist below and send the answers to the Biblatex developers along with the translations; i.e., you translate the `\DeclareBibliographyStrings` part but omit `\DeclareBibliographyExtras`. 
 
   1. What kind of dash do you use in number ranges like "35-50"? 
-    * `\textendash`? `\textemdash`? hyphen? 
-    * Are there any spaces around the dash? 
+      * `\textendash`? `\textemdash`? hyphen? 
+      * Are there any spaces around the dash? 
   2. What kind of dash do you use in date ranges like "1st January-3rd February 2009"? 
-    * `\textendash`? `\textemdash`? hyphen? 
-    * Are there any spaces around the dash? 
+      * `\textendash`? `\textemdash`? hyphen? 
+      * Are there any spaces around the dash? 
   3. In lists and enumerations, do you add a comma in addition to connectors like "and"? Examples: 
-    * UK English: "apples, oranges** and **cherries" 
-    * US English: "apples, oranges**, and **cherries" 
+      * UK English: "apples, oranges** and **cherries" 
+      * US English: "apples, oranges**, and **cherries" 
   4. How do you format short ordinals? Are ordinals gender/number sensitive? Examples: 
-    * English: 1st 2nd 3rd 4th 5th ... [= gender insensitive, 1-3 number sensitive] 
-    * German: 1. 2. 3. 4. 5. ... [= gender/number insensitive] 
-    * Spanish: 1º 2º 3º 4º 5º ... (masc.), 1ª 2ª 3ª 4ª 5ª ... (fem.) [= gender sensitive, number insensitive] 
-    * French: 1er 2e 3e 4e 5e ... (masc.), 1re 2e 3e 4e 5e ... (fem.) [= only 1 is gender/number sensitive] 
+      * English: 1st 2nd 3rd 4th 5th ... [= gender insensitive, 1-3 number sensitive] 
+      * German: 1. 2. 3. 4. 5. ... [= gender/number insensitive] 
+       * Spanish: 1º 2º 3º 4º 5º ... (masc.), 1ª 2ª 3ª 4ª 5ª ... (fem.) [= gender sensitive, number insensitive] 
+      * French: 1er 2e 3e 4e 5e ... (masc.), 1re 2e 3e 4e 5e ... (fem.) [= only 1 is gender/number sensitive] 
   5. What's the gender of the word "edition"? 
   6. What's the gender of the word "series" (of a journal)? 
   7. What's the long date format? Examples: 
-    * US English: [month name] [day as number], [year] = January 31, 2009 
-    * UK English: [day as ordinal] [month name] [year] = 31st January 2009 
+      * US English: [month name] [day as number], [year] = January 31, 2009 
+      * UK English: [day as ordinal] [month name] [year] = 31st January 2009 
   8. What's the short date format? Examples: 
-    * US English: month/day/year = 01/31/2009 
-    * UK English: day/month/year = 31/01/2009 
-    * German: day.month.year = 31.01.2009 
-    * Swedish: year-month-day = 2009-01-31 
+      * US English: month/day/year = 01/31/2009 
+      * UK English: day/month/year = 31/01/2009 
+      * German: day.month.year = 31.01.2009 
+      * Swedish: year-month-day = 2009-01-31 
+
+      What happens if the day is missing from the date?
   9. After which punctuation marks do you capitalize a word? Examples: 
-    * after ". ! ?" (English = package default) 
-    * after ". : ! ?" (German) 
+      * after ". ! ?" (English = package default) 
+      * after ". : ! ?" (German) 
+  10.  What's the 12h time format?/What's the 24h time format?
+  11. What's the format for dates with seasons only, such as 'Summer 2010'?
