@@ -44,6 +44,7 @@ Adding bibliography extras requires more in-depth knowledge of Biblatex's locali
      2. What happens if both day and month are missing?
      3. Does this day format use leading zeros?
      4. Please be specific about the spaces to be used (non-breakable, thin spaces).
+     5. What happens for date ranges with compact (1.--6. February 2010, 1. February--6. March 2010) and non-compact ranges (1. February 2010--6. February 2010)?
 
      Examples: 
       * US English: [month name] [day as number], [year] = January 1, 2009 
@@ -51,13 +52,18 @@ Adding bibliography extras requires more in-depth knowledge of Biblatex's locali
 
      Reduced precision examples:
       * UK English: March 2010
-      * UK English: 2010 
+      * UK English: 2010
+
+     Comp date range examples:
+       * US English: January 1--6, 2009; January 1--February 2, 2009 
+       
 
   8. What's the short date format?
      1. What happens if the day is missing from the date? 
      2. What happens if both day and month are missing?
      3. Does this day format use leading zeros?
      4. Please be specific about the spaces to be used (non-breakable, thin spaces).
+     5. What happens for date ranges with compact (1.--6. February 2010, 1. February--6. March 2010) and non-compact ranges (1. February 2010--6. February 2010)?
 
      Examples: 
       * US English: month/day/year = 01/31/2009 
