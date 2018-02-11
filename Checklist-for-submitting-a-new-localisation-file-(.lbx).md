@@ -39,16 +39,31 @@ Adding bibliography extras requires more in-depth knowledge of Biblatex's locali
       * French: 1er 2e 3e 4e 5e ... (masc.), 1re 2e 3e 4e 5e ... (fem.) [= only 1 is gender/number sensitive] 
   5. What's the gender of the word "edition"? 
   6. What's the gender of the word "series" (of a journal)? 
-  7. What's the long date format? Examples: 
-      * US English: [month name] [day as number], [year] = January 31, 2009 
-      * UK English: [day as ordinal] [month name] [year] = 31st January 2009 
-  8. What's the short date format? Examples: 
+  7. What's the long date format?
+     1. What happens if the day is missing from the date? 
+     2. What happens if both day and month are missing?
+     3. Does this day format use leading zeros?
+     4. Please be specific about the spaces to be used (non-breakable, thin spaces).
+
+     Examples: 
+      * US English: [month name] [day as number], [year] = January 1, 2009 
+      * UK English: [day as ordinal] [month name] [year] = 1st January 2009 
+
+     Reduced precision examples:
+      * UK English: March 2010
+      * UK English: 2010 
+
+  8. What's the short date format?
+     1. What happens if the day is missing from the date? 
+     2. What happens if both day and month are missing?
+     3. Does this day format use leading zeros?
+     4. Please be specific about the spaces to be used (non-breakable, thin spaces).
+
+     Examples: 
       * US English: month/day/year = 01/31/2009 
       * UK English: day/month/year = 31/01/2009 
       * German: day.month.year = 31.01.2009 
       * Swedish: year-month-day = 2009-01-31 
-
-      What happens if the day is missing from the date?
   9. After which punctuation marks do you capitalize a word? Examples: 
       * after ". ! ?" (English = package default) 
       * after ". : ! ?" (German) 
