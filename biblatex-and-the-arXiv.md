@@ -45,7 +45,7 @@ These releases update the TeX binaries as well as all installed packages. During
 
 Historic TeX live releases are available at ftp://tug.org/texlive/historic/ The distributions are in the state TeX live was released that year and do not include any updates. Historic releases also have no way of getting updates for certain packages.
 
-You can install several versions of TeX live on the same machine and maintain and use them separately. This is easily done by setting the PATH variable in a way to prefer the binaries from one of the installed TeX live versions. See https://tex.stackexchange.com/q/150892/ and https://tex.stackexchange.com/q/6521/. MacTeX even includes a handy utility to switch between the versions without having to change the PATH manually. See https://tex.stackexchange.com/q/7295/-
+You can install several versions of TeX live on the same machine and maintain and use them separately. This is easily done by setting the PATH variable in a way to prefer the binaries from one of the installed TeX live versions. See https://tex.stackexchange.com/q/150892/ and https://tex.stackexchange.com/q/6521/. MacTeX even includes a handy utility to switch between the versions without having to change the PATH manually. See http://www.tug.org/mactex/multipletexdistributions.html and https://tex.stackexchange.com/q/7295/.
 
 ## TeX live on arXiv
 
