@@ -1,3 +1,13 @@
+This page contains a short explanation and a possible solution for the dreaded
+
+    Package biblatex Warning: File '<file>.bbl' is wrong format version - expected 2.8.
+
+error that many people will have met upon submitting a `.bbl` file for `biblatex` to the arXiv (https://arxiv.org/).
+
+The first sections explains what this error means and why it appears, the second section deals with ways to obtain suitable package versions and the last section explains which TeX live installation is suitable for the task.
+
+If you are having trouble submitting your `biblatex`-generated bibliographies to the arXiv, please make sure you have read this entire guide.
+
 # `.bbl` files
 
 ## What does the `.bbl` file do?
@@ -19,6 +29,8 @@ BibTeX's `.bbl` files don't usually know a `.bbl` file version, a `.bbl` file pr
 Sometimes development of new features for `biblatex` necessitates changes in the information or the format of the information passed by Biber to `biblatex`. Since the `.bbl` file is temporary in nature (it is recreated by a Biber run, which is necessary whenever information in the `.bib` file changes) it is usually seen as acceptable to implement changes that make the format of the `.bbl` backwards incompatible. In that case the `.bbl` file version is increased and `biblatex` will only accept `.bbl` files with the correct version number. Likewise Biber will only produce `.bbl` files of a particular `.bbl` file version. See also https://tex.stackexchange.com/q/410512/.
 
 Please note that the *`.bbl` file version* does not coincide with the *`biblatex` version*. It is not unusual for several `biblatex` versions to accept the same `.bbl` file version, for example `biblatex` 3.5, 3.6 and 3.7 all work with `.bbl` file version 2.8.
+
+As a final note: While this section was written with `biblatex` and the Biber backend in mind much the same holds for the BibTeX backend for `biblatex` as well. A BibTeX-produced `.bbl` file for `biblatex` must have been processed with the correct `biblatex` version, otherwise a similar error occurs.
 
 ## `.bbl` files in arXiv uploads
 
