@@ -6,7 +6,7 @@ error that many people will have met upon submitting a `.bbl` file for `biblatex
 
 The first sections explains what this error means and why it appears, the second section deals with ways to obtain suitable package versions and the last section explains which TeX live installation is suitable for the task.
 
-If you are having trouble submitting your `biblatex`-generated bibliographies to the arXiv, please make sure you have read this entire guide.
+If you are having trouble submitting your `biblatex`-generated bibliographies to the arXiv, please make sure you have read this entire guide. Throughout this guide many questions and answers on TeX Stackexchange are linked, if open questions remain even after you have read this guide, you may want to consult the links as well.
 
 # `.bbl` files
 
