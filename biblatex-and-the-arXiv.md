@@ -46,7 +46,7 @@ Older release versions of both `biblatex` and Biber are available on Sourceforge
 
 **It is not recommended to replace your current `biblatex` and Biber installation with older versions.** `biblatex` depends on several packages and `biblatex` styles may have version dependencies as well. That means that you can never be sure that only `biblatex` and Biber need to be replaced. Other packages and styles may need to be replaced as well. Historic versions of dependencies may not be publicly available (CTAN only has the current versions), so it can be extremely hard to set up a fully functioning system that way. See also https://tex.stackexchange.com/q/438449/.
 
-The safest and lest work-intensive way to obtain a system with the correct versions would be to install a TeX live that comes closest to the overall package requirements (and possibly update or downgrade certain packages).
+The safest and least work-intensive way to obtain a system with the correct versions would be to install a TeX live that comes closest to the overall package requirements (and possibly update or downgrade certain packages).
 
 
 
@@ -63,15 +63,13 @@ You can install several versions of TeX live on the same machine and maintain an
 
 Stability and maintainability is an important requirement for the arXiv so it is not viable to deploy rolling package updates and yearly TeX live updates on their system.  Currently (September 2018) the arXiv is running TeX live 2016, but they did not install that version on their servers immediately when it came out in spring 2016, the deployment was completed in February 2017. It stands to reason that the package versions installed on the arXiv date to around winter 2016/17. See https://confluence.cornell.edu/display/arxivpub/2016+arXiv+Roadmap, https://tex.stackexchange.com/q/358831/. 
 
-Since the TeX live 2016 on the arXiv includes updates made to packages during 2016, the historic TeX live 2016 may not accurately reproduce the version on the arXiv. (For example TeX live 2016 would include `biblatex` 3.3, but the arXiv runs at least 3.5.)
-
-**As far as `biblatex` and Biber are concerned TeX live 2017 would be a better fit for the arXiv system (as it is today).** See also https://tex.stackexchange.com/q/429436/ and https://tex.stackexchange.com/q/450933/.
+Since the TeX live 2016 on the arXiv includes updates made to packages during 2016, the historic TeX live 2016 may not accurately reproduce the version on the arXiv. (For example TeX live 2016 would include `biblatex` 3.3, but the arXiv runs at least 3.5.) Indeed **as far as `biblatex` and Biber are concerned TeX live 2017 would be a better fit for the arXiv system (as it is today).** See also https://tex.stackexchange.com/q/429436/ and https://tex.stackexchange.com/q/450933/.
 
 For future reference it might be a good idea to track the development of the TeX versions on the arXiv and take a snapshot of a current system when arXiv announce a new TeX live version has been deployed.
 
 # Installing historic TeX live versions
 
-Images of historic TeX live releases are kept at ftp://tug.org/texlive/historic/. Download the ISO of the version you would like to install, mount it and follow the installation procedure. After the installation is finished you should have a fully working TeX live installation on your system. You can use it either by setting up the PATH as necessary or (more awkwardly) by calling the binaries with full path names.
+As mentioned above, images of historic TeX live releases are kept at ftp://tug.org/texlive/historic/. Download the ISO of the version you would like to install, mount it and follow the installation procedure. After the installation is finished you should have a fully working TeX live installation on your system. You can use it either by setting up the PATH as necessary or (more awkwardly) by calling the binaries with full path names.
 
 
 # tl;dr
