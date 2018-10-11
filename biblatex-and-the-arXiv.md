@@ -38,7 +38,7 @@ The arXiv does not want to have to go through a full cycle of running LaTeX, Bib
 
 If you upload a `.bbl` file for `biblatex`, the version of the `.bbl` file you upload must coincide with the version that the `biblatex` installed on the arXiv system expects.
 
-At the moment the arXiv runs `biblatex` 3.7, which expects `.bbl` file version 2.8. That means that the `.bbl` file you upload should be produced by `biblatex` 3.8/Biber 2.7 (`biblatex` 3.5 or 2.6 and Biber 2.6 would also be OK). So the only way to satisfy the arXiv is to obtain those `biblatex` and Biber versions and run your document with them.
+At the moment the arXiv runs `biblatex` 3.7, which expects `.bbl` file version 2.8. That means that the `.bbl` file you upload should be produced by `biblatex` 3.7/Biber 2.7 (`biblatex` 3.5 or 2.6 and Biber 2.6 would also be OK). So the only way to satisfy the arXiv is to obtain those `biblatex` and Biber versions and run your document with them.
 
 # Getting the right package versions
 
