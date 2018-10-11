@@ -6,7 +6,7 @@ error that many people will have met upon submitting a `.bbl` file for `biblatex
 
 The first sections explains what this error means and why it appears, the second section deals with ways to obtain suitable package versions and the last section explains which TeX live installation is suitable for the task.
 
-If you are having trouble submitting your `biblatex`-generated bibliographies to the arXiv, please make sure you have read this entire guide. Throughout this guide many questions and answers on TeX Stackexchange are linked, if open questions remain even after you have read this guide, you may want to consult the links as well.
+If you are having trouble submitting your `biblatex`-generated bibliographies to the arXiv, please make sure you have read the entire guide. Throughout this guide many questions and answers on TeX Stackexchange are linked, if open questions remain even after you have read this guide, you may want to consult the links as well.
 
 # `.bbl` files
 
@@ -38,7 +38,7 @@ The arXiv does not want to have to go through a full cycle of running LaTeX, Bib
 
 If you upload a `.bbl` file for `biblatex`, the version of the `.bbl` file you upload must coincide with the version that the `biblatex` installed on the arXiv system expects.
 
-At the moment the arXiv runs `biblatex` 3.7, which expects `.bbl` file version 2.8. That means that the `.bbl` file you upload should be produced by `biblatex` 3.7/Biber 2.7 (`biblatex` 3.5 or 2.6 and Biber 2.6 would also be OK). So the only way to satisfy the arXiv is to obtain those `biblatex` and Biber versions and run your document with them.
+At the moment the arXiv runs `biblatex` 3.7, which expects `.bbl` file version 2.8. That means that the `.bbl` file you upload should be produced by `biblatex` 3.7 and Biber 2.7 (`biblatex` 3.5 or 3.6 with Biber 2.6 would also be OK). So the only way to satisfy the arXiv is to obtain those `biblatex` and Biber versions and run your document with them.
 
 # Getting the right package versions
 
@@ -72,3 +72,10 @@ For future reference it might be a good idea to track the development of the TeX
 # Installing historic TeX live versions
 
 Images of historic TeX live releases are kept at ftp://tug.org/texlive/historic/. Download the ISO of the version you would like to install, mount it and follow the installation procedure. After the installation is finished you should have a fully working TeX live installation on your system. You can use it either by setting up the PATH as necessary or (more awkwardly) by calling the binaries with full path names.
+
+
+# tl;dr
+
+The error message means that the version of `biblatex` and Biber that produced the `.bbl` file you uploaded is not the same as the version of `biblatex` that the arXiv is running. Currently the arXiv runs `biblatex` 3.7, so you should upload a `.bbl` file that was produced with and for `biblatex` 3.7 and Biber 2.7. Note that the *`.bbl` format version* (2.8) reported in the error message does in general not coincide with either the `biblatex` or the Biber version.
+
+Instead of downgrading only certain packages it can be easier to install a complete TeX distribution that tries to mirror the package version on the arXiv. As far as `biblatex` and Biber are concerned the best fit for that task is an un-updated TeX live 2017 installation.
