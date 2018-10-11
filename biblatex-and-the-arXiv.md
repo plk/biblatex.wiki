@@ -79,8 +79,8 @@ For future reference it might be a good idea to track the development of the TeX
 As mentioned above, images of historic TeX live releases are kept at ftp://tug.org/texlive/historic/. Download the ISO of the version you would like to install, mount it and follow the installation procedure. After the installation is finished you should have a fully working TeX live installation on your system. You can use it either by setting up the PATH as necessary or (more awkwardly) by calling the binaries with full path names.
 
 
-### tl;dr
+# tl;dr
 
-The error message means that the version of `biblatex` and Biber that produced the `.bbl` file you uploaded is not the same as the version of `biblatex` that the arXiv is running. Currently the arXiv runs `biblatex` 3.7, so you should upload a `.bbl` file that was produced with and for `biblatex` 3.7 and Biber 2.7. Note that the *`.bbl` format version* (2.8) reported in the error message does in general not coincide with either the `biblatex` or the Biber version.
+The error message means that the version of `biblatex` and Biber that produced the `.bbl` file you uploaded is not the same as the version of `biblatex` that the arXiv is running. Note that the *`.bbl` format version* (2.8) reported in the error message does in general not coincide with either the `biblatex` or the Biber version.
 
-Instead of downgrading only certain packages it can be easier to install a complete TeX distribution that tries to mirror the package version on the arXiv. As far as `biblatex` and Biber are concerned the best fit for that task is an un-updated TeX live 2017 installation.
+You can either [upload your version of `biblatex`](#uploading-the-relevant-parts-of-biblatex), or make a compatible `.bbl` to the arXiv's version by installing the correct version. Currently the arXiv runs `biblatex` 3.7, so you should upload a `.bbl` file that was produced with and for `biblatex` 3.7 and Biber 2.7. Instead of downgrading only certain packages, it can be easier to install a complete TeX distribution that tries to mirror the package version on the arXiv. As far as `biblatex` and Biber are concerned the best fit for that task is an un-updated TeX live 2017 installation.
