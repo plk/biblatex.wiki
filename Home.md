@@ -1,4 +1,4 @@
-# RELEASE NOTES FOR VERSION 3.12(?) *unreleased, still under devlopment*
+# RELEASE NOTES FOR VERSION 3.12 *not officially on CTAN yet*
 - **INCOMPATIBLE CHANGE** The syntax for defining data annotations in the
   BibLaTeXML data source format has changed to accommodate named
   annotations. Annotations are no longer attributes but are fully-fledged
@@ -62,6 +62,9 @@
   `nametitledelim`.
   For compatibility reasons `\labelnamepunct` still pops up in the code here
   and there, but `nametitledelim` should be preferred now.
+- The `xstring` package is not loaded by default any more.
+  Style developers whose styles make use of that package should load it
+  explicitly.
 - `authoryear.bbx` now has a macro `bbx:ifmergeddate` that can be used to
   check whether the date has been printed at the beginning of an entry
   and can thus be suppressed later in the `date` and `issue+date` macros.
@@ -105,6 +108,18 @@
 - `\DeclareCitePunctuationPosition` can be used to configure the punctuation
   position for citation commands similar to the optional `position` argument
   of `\DeclareAutoCiteCommand`.
+- If the `\pdfmdfivesum` primitive is available (via `pdftexcmds`'
+  `\pdf@mdfivesum`) the `labelprefix` value is hashed for internal use, making
+  it safer for construction of macro names and the like. If you don't like
+  that you can turn off the behaviour by redefining `\blx@mdfivesum`. The
+  fallback in case `\pdf@mdfivesum` is unavailable is
+  ```
+  \let\blx@mdfivesum\@firstofone
+  ```
+
+  As before the labelprefix value is fully expanded before use. If its contents
+  are unexpandable you need to avoid expansion with `\detokenize`.
+
 
 # RELEASE NOTES FOR VERSION 3.11
 - `\printbiblist` now supports `driver` and `biblistfilter` options
