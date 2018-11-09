@@ -1,4 +1,4 @@
-# RELEASE NOTES FOR VERSION 3.12 *not officially on CTAN yet*
+# RELEASE NOTES FOR VERSION 3.12
 - **INCOMPATIBLE CHANGE** The syntax for defining data annotations in the
   BibLaTeXML data source format has changed to accommodate named
   annotations. Annotations are no longer attributes but are fully-fledged
