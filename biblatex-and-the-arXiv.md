@@ -22,7 +22,7 @@ In both cases the `.bbl` file is a temporary and intermediate file to pass infor
 
 ## `.bbl` file versions
 
-BibTeX's `.bbl` files don't usually know a `.bbl` file version, a `.bbl` file produced years ago by an older version of a style usually works fine now. This has two main reasons. (1) Many `.bst` styles have been stable for a long time. (2) Most `.bst` styles use fairly high-level macros that are unlikely to have undergone change (there are some counter examples here: some really old `.bst` styles still use the deprecated two-letter font switches, with a modern KOMA version those font switches are disables by default and need to be requested with a compatibility option).
+BibTeX's `.bbl` files don't usually know a `.bbl` file version, a `.bbl` file produced years ago by an older version of a style usually works fine now. This has two main reasons. (1) Many `.bst` styles have been stable for a long time. (2) Most `.bst` styles use fairly high-level macros that are unlikely to have undergone change (there are some counter examples here: some old `.bst` styles still use the deprecated two-letter font switches (https://texfaq.org/FAQ-2letterfontcmd), with a modern KOMA script version those font switches are disabled by default and need to be requested with a compatibility option).
 
 `biblatex`'s `.bbl` files on the other hand have a `.bbl` file version. Since the `.bbl` files is used to pass information from the `.bib` file to `biblatex` it is crucial that `biblatex` understand the format of the `.bbl` file.
 
@@ -30,7 +30,7 @@ Sometimes development of new features for `biblatex` necessitates changes in the
 
 Please note that the *`.bbl` file version* does not coincide with the *`biblatex` version*. It is not unusual for several `biblatex` versions to accept the same `.bbl` file version, for example `biblatex` 3.5, 3.6 and 3.7 all work with `.bbl` file version 2.8.
 
-As a final note: While this section was written with `biblatex` and the Biber backend in mind much the same holds for the BibTeX backend for `biblatex` as well. A BibTeX-produced `.bbl` file for `biblatex` must have been processed with the correct `biblatex` version, otherwise a similar error occurs.
+As a final note: While this section was written with `biblatex` and the Biber backend in mind much the same holds for the BibTeX backend for `biblatex` as well. A BibTeX-produced `.bbl` file for `biblatex` must have been processed with the correct `biblatex` version (specifically the correct version of `biblatex.bst`), otherwise a similar error occurs.
 
 ## `.bbl` files in arXiv uploads
 
