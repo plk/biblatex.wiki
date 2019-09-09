@@ -1,3 +1,6 @@
+# RELEASE NOTES FOR VERSION 3.13a
+- Bugfix release.
+
 # RELEASE NOTES FOR VERSION 3.13
 - **INCOMPATIBLE CHANGE** Any custom per-entry options in datasources must
   be defined with `\DeclareEntryOption` in order for biber to recognise
