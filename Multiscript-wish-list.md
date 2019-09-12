@@ -11,3 +11,18 @@ A field must have some variants
   - normalised (`Acta Barnabae`/ `Actes de Barnabé`)
 
 
+## Syntaxis
+
+- `<field>-<variant>-<lang>` : the most natural
+- `<variant>-<lang>-<field>`: maybe easer to implement (?)
+
+## Style interface
+
+`\printfield` : 
+- without option, will print the form of the field defined:
+  - by entry option
+  - by package loading option
+  - by .cfg option
+  - by style option 
+(the same hierarchy as for other option)
+- can take option : `<variant>` and `<lang>` 
