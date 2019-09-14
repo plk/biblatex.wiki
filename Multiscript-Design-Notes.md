@@ -13,16 +13,16 @@
 ## Syntax
 ### Field based (option 1)
 
-Pros - Everything contained in one entry
-Cons - Messy and complex to implement, breaks editor support and import/export of data
+**Pros** - Everything contained in one entry  
+**Cons** - Messy and complex to implement, breaks editor support and import/export of data
 
 - `<field>-<variant>-<lang>` : the most natural
 - `<variant>-<lang>-<field>`: maybe easer to implement (?)
 
 ### Entry based (option 2)
 
-Pros - Consistent with e.g. Related entries mechanism, better compatibility with editors, more readable
-Cons - Data spread over multiple entries, more complex implementation for things like inheritance and sourcemaps
+**Pros** - Consistent with e.g. Related entries mechanism, better compatibility with editors, more readable  
+**Cons** - Data spread over multiple entries, more complex implementation for things like inheritance and sourcemaps
 
 ```
 @BOOK{ms1,
