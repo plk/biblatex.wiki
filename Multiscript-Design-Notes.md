@@ -1,6 +1,6 @@
 ## Design Decisions
-- BCP47 specifiers for languages (_not_ babel/polyglossia identifiers)
 - Fields will have 'variants' which are a combination of field name, 'form' and language.
+- BCP47 specifiers for languages (_not_ babel/polyglossia identifiers)
 - Arbitrary variant forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised'.
 - Form defaults to 'original' if not specified
 
