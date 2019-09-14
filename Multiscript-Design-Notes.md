@@ -4,7 +4,7 @@
 - Arbitrary variant forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised'.
 - Form defaults to 'original' if not specified
 
-## Examples of variants
+## Examples of variant forms
 - original (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
 - transcription (`Periodoi kai martyrion tou agiou Barnaba tou apostolou`)
 - translation (`Voyages et martyres de Saint Barnabé, l'apotre`)
