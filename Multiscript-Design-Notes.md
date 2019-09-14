@@ -1,5 +1,3 @@
-# Multiscript wish list
-
 ## Design Decisions
 - BCP47 specifiers for languages (_not_ babel/polyglossia identifiers)
 - Fields will have 'variants' which is a combination of field name, 'form' and language.
