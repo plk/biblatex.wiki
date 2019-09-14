@@ -22,7 +22,7 @@
 ### Entry based (option 2)
 
 **Pros** - Consistent with e.g. Related entries mechanism, better compatibility with editors, more readable  
-**Cons** - Data spread over multiple entries, more complex implementation for things like inheritance and sourcemaps
+**Cons** - Data spread over multiple entries, more complex implementation for things like inheritance and sourcemaps, variants of fields implemented as separate entries
 
 ```
 @BOOK{ms1,
