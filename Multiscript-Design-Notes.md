@@ -11,57 +11,42 @@
 - normalised (`Acta Barnabae`/ `Actes de Barnabé`)
 
 ## Syntax
-### Field based (option 1)
+### Field based
 
 **Pros** - Everything contained in one entry  
 **Cons** - Messy and complex to implement, breaks editor support and import/export of data
 
-- `<field>-<variant>-<lang>` : the most natural
-- `<variant>-<lang>-<field>`: maybe easer to implement (?)
+- `<field>-<variant>-<bcpident>`
 
-### Entry based (option 2)
+The '-' separator will be configurable via a biber option.
 
-**Pros** - Consistent with e.g. Related entries mechanism, better compatibility with editors, more readable  
-**Cons** - Data spread over multiple entries, more complex implementation for things like inheritance and sourcemaps, variants of fields implemented as separate entries
+### Dealing with lists
+
+Lists (especially name lists) need a variant specifier per list item. This is possible in an extension of biber's extended name format but this is not backwards compatible with standard bibtex syntax. We could, therefore, use the biber annotation feature:
 
 ```
-@BOOK{ms1,
-  LANGID = {greek},
-  VARIANTTYPE = {original},
-  VARIANTS = {ms2, ms3, ms4, ms5, ms6},
-  TITLE = {Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου},
-}
-
-@BOOK{ms2,
-  LANGID = {greek},
-  VARIANTTYPE = {transcribed},
-  TITLE = {Periodoi kai martyrion tou agiou Barnaba tou apostolou},
-}
-
-@BOOK{ms3,
-  LANGID = {greek},
-  VARIANTTYPE = {transliteration},
-  TITLE = {Periodoi kai martyrion tou agiou Barnaba tou apostolou},
-}
-
-@BOOK{ms4,
-  LANGID = {french},
-  VARIANTTYPE = {translated},
-  TITLE = {Voyages et martyres de Saint Barnabé, l'apotre},
-}
-
-@BOOK{ms5,
-  LANGID = {french},
-  VARIANTTYPE = {normalised},
-  TITLE = {Actes de Barnabé},
-}
-
-@BOOK{ms6,
-  LANGID = {latin},
-  VARIANTTYPE = {normalised},
-  TITLE = {Acta Barnabae},
-}
+  AUTHOR_original              = {Пушкин, Александр and 徐冰},
+  AUTHOR_original+an           = {1=ru-Cyrl-;2=zh-Hant},
+  AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transcription_Latn+an = {1=ru;2=zh},
+  AUTHOR_transcription_Grek    = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
+  AUTHOR_transcription_Grek+an = {1=ru;2=zh}
 ```
+This may require a special syntax element for identifying variant annotations in the annotation list itself so that they can inherit from the higher-level field variant information. That is:
+
+```
+  AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transcription_Latn+an = {1=ru;2=zh}
+```
+
+Really means:
+
+```
+  AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transcription_Latn+an = {1=transcription-ru-Latn;2=transcription-zh-Latn},
+```
+
+This way, we have complete information about how to format every part of a list. Normal  fields are a simpler case than this.
 
 ## Style interface
 ### Option 1 (built-in to field presentation macros)
