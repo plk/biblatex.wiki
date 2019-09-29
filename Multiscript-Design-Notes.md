@@ -26,7 +26,7 @@ Lists (especially name lists) need a variant specifier per list item. This is po
 
 ```
   AUTHOR_original              = {Пушкин, Александр and 徐冰},
-  AUTHOR_original+an           = {1=ru-Cyrl-;2=zh-Hant},
+  AUTHOR_original+an           = {1=ru-Cyrl;2=zh-Hant},
   AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
   AUTHOR_transcription_Latn+an = {1=ru;2=zh},
   AUTHOR_transcription_Grek    = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
