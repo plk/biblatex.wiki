@@ -27,23 +27,24 @@ Lists (especially name lists) need a variant specifier per list item. This is po
 ```
   AUTHOR_original              = {Пушкин, Александр and 徐冰},
   AUTHOR_original+an           = {1=ru-Cyrl;2=zh-Hant},
-  AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transcription_Latn+an = {1=ru;2=zh},
-  AUTHOR_transcription_Grek    = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
-  AUTHOR_transcription_Grek+an = {1=ru;2=zh}
+  AUTHOR_transliteration_ru-Latn    = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transliteration_ru-Latn+an = {1=ru;2=zh},
+  AUTHOR_transliteration_ru-Grek    = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
+  AUTHOR_transliteration_ru-Grek+an = {1=ru;2=zh}
 ```
-This may require a special syntax element for identifying variant annotations in the annotation list itself so that they can inherit from the higher-level field variant information. That is:
+
+This may require a special syntax element for identifying variant annotations in the annotation list itself so that they can inherit from the higher-level field variant information. The annotation BCP47 tags would override the relevant parts of the field tag so:
 
 ```
-  AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transcription_Latn+an = {1=ru;2=zh}
+  AUTHOR_transliteration_ru-Latn    = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transliteration_ru-Latn+an = {1=ru;2=zh}
 ```
 
 Really means:
 
 ```
-  AUTHOR_transcription_Latn    = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transcription_Latn+an = {1=transcription-ru-Latn;2=transcription-zh-Latn},
+  AUTHOR_transliteration_ru-Latn    = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transliteration_ru-Latn+an = {1=ru-Latn;2=zh-Latn},
 ```
 
 This way, we have complete information about how to format every part of a list. Normal  fields are a simpler case than this.
