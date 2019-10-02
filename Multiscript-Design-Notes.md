@@ -1,7 +1,8 @@
 ## Design Decisions
-- Fields will have 'variants' which are a combination of field name, 'form' and language.
-- BCP47 specifiers for languages (_not_ babel/polyglossia identifiers)
-- Arbitrary variant forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised'.
+- Don't use 'variant' as the name for the field alternates as this is already a term in BCP47 and could be confusing
+- Fields will have 'alternates' which are a combination of field name, 'form' and language tag
+- Only valid BCP47 specifiers for language tags (_not_ babel/polyglossia identifiers)
+- Arbitrary alternate forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised' etc.
 - Form defaults to 'original' if not specified
 
 ## Examples of variant forms
@@ -16,35 +17,35 @@
 **Pros** - Everything contained in one entry  
 **Cons** - Messy and complex to implement, breaks editor support and import/export of data
 
-- `<field>_<variant>_<bcp47tag>`
+- `<field>_<form>_<bcp47tag>`
 
 The '_' separator will be configurable via a biber option.
 
 ### Dealing with lists
 
-Lists (especially name lists) need a variant specifier per list item. This is possible in an extension of biber's extended name format but this is not backwards compatible with standard bibtex syntax. We could, therefore, use the biber annotation feature:
+Lists (especially name lists) need an language tag specifier per list item. This would be possible in an extension of biber's extended name format but this is not backwards compatible with standard bibtex syntax. We could, therefore, use the biber annotation feature:
 
 ```
-  AUTHOR_original              = {Пушкин, Александр and 徐冰},
-  AUTHOR_original+an           = {1=ru-Cyrl;2=zh-Hant},
-  AUTHOR_transliteration_ru-Latn    = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an = {1=ru;2=zh},
-  AUTHOR_transliteration_ru-Grek    = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
-  AUTHOR_transliteration_ru-Grek+an = {1=ru;2=zh}
+  AUTHOR_original                            = {Пушкин, Александр and 徐冰},
+  AUTHOR_original+an:lantags                 = {1=ru-Cyrl;2=zh-Hant},
+  AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru;2=zh},
+  AUTHOR_transliteration_ru-Grek             = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
+  AUTHOR_transliteration_ru-Grek+an:langtags = {1=ru;2=zh}
 ```
 
-This may require a special syntax element for identifying variant annotations in the annotation list itself so that they can inherit from the higher-level field variant information. The annotation BCP47 tags would override the relevant parts of the field tag so:
+Annotations can be named and language tag annotations are named using the reserved annotation name `langtags`. The annotation BCP47 tags would override the relevant parts of the field tag so:
 
 ```
-  AUTHOR_transliteration_ru-Latn    = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an = {1=ru;2=zh}
+  AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru;2=zh}
 ```
 
 Really means:
 
 ```
-  AUTHOR_transliteration_ru-Latn    = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an = {1=ru-Latn;2=zh-Latn},
+  AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
+  AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru-Latn;2=zh-Latn},
 ```
 
 This way, we have complete information about how to format every part of a list. Normal  fields are a simpler case than this.
