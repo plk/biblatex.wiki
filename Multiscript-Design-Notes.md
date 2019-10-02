@@ -16,9 +16,9 @@
 **Pros** - Everything contained in one entry  
 **Cons** - Messy and complex to implement, breaks editor support and import/export of data
 
-- `<field>-<variant>-<bcp47tag>`
+- `<field>_<variant>_<bcp47tag>`
 
-The '-' separator will be configurable via a biber option.
+The '_' separator will be configurable via a biber option.
 
 ### Dealing with lists
 
