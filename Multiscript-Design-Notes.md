@@ -38,7 +38,7 @@ Annotations can be named and language tag annotations are named using the reserv
 
 ```
   AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru;2=zh}
+  AUTHOR_transliteration_ru-Latn+an:langtags = {2=zh}
 ```
 
 Really means:
