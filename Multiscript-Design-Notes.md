@@ -29,7 +29,7 @@ Lists (especially name lists) need an language tag specifier per list item. This
   AUTHOR_original                            = {Пушкин, Александр and 徐冰},
   AUTHOR_original+an:lantags                 = {1=ru-Cyrl;2=zh-Hant},
   AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru;2=zh},
+  AUTHOR_transliteration_ru-Latn+an:langtags = {2=zh},
   AUTHOR_transliteration_ru-Grek             = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
   AUTHOR_transliteration_ru-Grek+an:langtags = {2=zh}
 ```
