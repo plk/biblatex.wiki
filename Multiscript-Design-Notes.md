@@ -31,7 +31,7 @@ Lists (especially name lists) need an language tag specifier per list item. This
   AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
   AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru;2=zh},
   AUTHOR_transliteration_ru-Grek             = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
-  AUTHOR_transliteration_ru-Grek+an:langtags = {1=ru;2=zh}
+  AUTHOR_transliteration_ru-Grek+an:langtags = {2=zh}
 ```
 
 Annotations can be named and language tag annotations are named using the reserved annotation name `langtags`. The annotation BCP47 tags would override the relevant parts of the field tag so:
