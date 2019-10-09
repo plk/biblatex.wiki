@@ -6,7 +6,7 @@
 - Form defaults to 'original' if not specified
 
 ## Examples of variant forms
-- original (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
+- default (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
 - transcription (`Periodoi kai martyrion tou agiou Barnaba tou apostolou`)
 - translation (`Voyages et martyres de Saint Barnabé, l'apotre`)
 - normalised (`Acta Barnabae`/ `Actes de Barnabé`)
