@@ -4,6 +4,7 @@
 - Only valid BCP47 specifiers for language tags (_not_ babel/polyglossia identifiers)
 - Arbitrary alternate forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised' etc.
 - Form defaults to 'default' if not specified
+- Language tag defaults to the biber option `msslang` if not specified
 
 ## Examples of variant forms
 - default (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
