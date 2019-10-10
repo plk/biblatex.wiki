@@ -3,7 +3,7 @@
 - Fields will have 'alternates' which are a combination of field name, 'form' and language tag
 - Only valid BCP47 specifiers for language tags (_not_ babel/polyglossia identifiers)
 - Arbitrary alternate forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised' etc.
-- Form defaults to 'original' if not specified
+- Form defaults to 'default' if not specified
 
 ## Examples of variant forms
 - default (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
