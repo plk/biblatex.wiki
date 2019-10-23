@@ -1,12 +1,15 @@
 ## Design Decisions
 - Don't use 'variant' as the name for the field alternates as this is already a term in BCP47 and could be confusing
-- Fields will have 'alternates' which are a combination of field name, 'form' and language tag
+- Fields will have 'alternates' which are a combination of field name, 'form' and BCP47 language tag
 - Only valid BCP47 specifiers for language tags (_not_ babel/polyglossia identifiers)
 - Arbitrary alternate forms, up to the user, e.g. 'transcription', 'transliteration', 'normalised' etc.
-- Form defaults to 'default' if not specified
-- Language tag defaults to the biber option `msslang` if not specified
+- When reading the bibliography data:
+  - form defaults to 'default' if not specified
+  - language tag defaults to, in order of precedence, if not specified:
+    - language tag determined from `LANGID` field of entry
+    - biber option `msslang`
 
-## Examples of variant forms
+## Examples of alternate forms
 - default (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
 - transcription (`Periodoi kai martyrion tou agiou Barnaba tou apostolou`)
 - translation (`Voyages et martyres de Saint Barnabé, l'apotre`)
