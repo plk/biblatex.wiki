@@ -8,6 +8,8 @@
   - language tag defaults to, in order of precedence, if not specified:
     - language tag determined from `LANGID` field of entry
     - biber option `msslang`
+- When writing .bbl:
+  - if form/lang of entry match form/lang of refcontext, omit form and land of entry
 
 ## Examples of alternate forms
 - default (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
