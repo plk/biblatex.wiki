@@ -10,6 +10,8 @@
     - biber option `msslang`
 - When writing .bbl:
   - if form/lang of entry match form/lang of refcontext, omit form and land of entry
+  - form/lang of refcontext inherit from global biblatex `msform`/`mslang` options values but can be overridden per-refcontext
+  - global `mslang` option derives from document language setting (`\bbl@main@language` or `english`)
 
 ## Examples of alternate forms
 - default (`Περίοδοι καὶ μαρτύριον τοῦ ἁγίου Βαρνάβα τοῦ ἀποστόλου`)
