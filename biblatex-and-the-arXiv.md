@@ -12,7 +12,7 @@ If you are having trouble submitting your `biblatex`-generated bibliographies to
 
 ## What does the `.bbl` file do?
 
-When you create a bibliography in your LaTeX document LaTeX does not read the bibliographic data from the `.bib` file itself, instead you need to run an auxiliary program (BibTeX or Biber) to compile the bibliography into a format usable by LaTeX. The whole process is explained brilliantly by Paul Stanley in https://tex.stackexchange.com/q/63852/ – if you are not familiar with the compilation cycle of running LaTeX, Biber/BibTeX, LaTeX, LaTeX or the reasons why that order is necessary, please have a look at that explanation.
+When you create a bibliography in your LaTeX document LaTeX does not read the bibliographic data from the `.bib` file itself, instead you need to run an auxiliary program (BibTeX or Biber) to compile the bibliography into a format usable by LaTeX. The whole process is explained brilliantly by Paul Stanley in https://tex.stackexchange.com/a/63875/133551 – if you are not familiar with the compilation cycle of running LaTeX, Biber/BibTeX, LaTeX, LaTeX or the reasons why that order is necessary, please have a look at that explanation.
 
 The `.bbl` file as produced by BibTeX or Biber contains the relevant data from the `.bib` file in a format that LaTeX can understand and use. The format of the `.bbl` file differs significantly between classical BibTeX and `biblatex`.
 
