@@ -1,4 +1,4 @@
-# RELEASE NOTES FOR VERSION 3.14 (not yet released)
+# RELEASE NOTES FOR VERSION 3.14
 - biber from version 2.14 has extended, granular XDATA functionality to
   allow referencing from and to parts of fields. This makes XDATA entries into
   more general data sharing containers.
