@@ -1,15 +1,45 @@
+# RELEASE NOTES FOR VERSION 3.15 (UNRELEASED DEV VERSION)
+- Fixed a long-standing issue with `\intitlepunct`.
+  The old definition
+  ```
+  \newbibmacro*{in:}{%
+    \printtext{%
+      \bibstring{in}\intitlepunct}}
+  ```
+  would print `\intitlepunct` directly and not via the punctuation
+  buffer. Since the `\add...` punctuation macros guard against
+  undesired double punctuation, this would usually not show as an
+  issue (except in edge cases https://tex.stackexchange.com/q/175730/,
+  https://github.com/plk/biblatex/issues/943).
+  The new definition uses the punctuation tracker to print
+  `\intitlepunct`.
+  ```
+  \newbibmacro*{in:}{%
+    \bibstring{in}%
+    \printunit{\intitlepunct}}
+  ```
+  `\printunit` is needed instead of `\setunit` to stop subsequent
+  `\setunit`s from overriding `\intitlepunct` in case of missing
+  fields.
+- Added `\mautocite` and `\Mautocite`.
+
 # RELEASE NOTES FOR VERSION 3.14
 - biber from version 2.14 has extended, granular XDATA functionality to
   allow referencing from and to parts of fields. This makes XDATA entries into
   more general data sharing containers.
+- Biber applies Perl's Unicode case folding to normalise the
+  capitalisation of field names and entry types when reading from the
+  `.bib` file. The output in the `.bbl` (what comes out on the
+  `biblatex` side uses the capitalisation from the data model; the only
+  exception are unknown entry types which are passed on *exactly*
+  as they are given in the `.bib` file - of course it is strongly
+  recommended to define all entry types one intends to use in the
+  data model).
 - `biblatex` now interfaces with `polyglossia` much better and can deal
   with language variants.
   Note that `polyglossia` v1.45 (2019/10/27) is required for this
   to work properly, it is strongly recommended to update `polyglossia`
   to this or a later (current) version.
-
-# RELEASE NOTES FOR VERSION 3.13a
-- Bugfix release.
 
 # RELEASE NOTES FOR VERSION 3.13
 - **INCOMPATIBLE CHANGE** Any custom per-entry options in datasources must
@@ -17,7 +47,7 @@
   them and pass them out in the `.bbl`.
   This should not adversely affect any code using the documented
   `\Decalare...Option` interface, so should be uncritical for most users.
-- Add `\DeclareBiblatexOption` as a convenient interface to declare the same
+- Added `\DeclareBiblatexOption` as a convenient interface to declare the same
   option in different scopes. This should help avoid code duplication.
   For example
   ```
@@ -111,7 +141,6 @@
   \ExecuteBibliographyOptions[online]{doi=false}
   ```
   since the `doi` option is now available on a per-type level.
-
 
 
 # RELEASE NOTES FOR VERSION 3.12
@@ -236,7 +265,6 @@
   As before the labelprefix value is fully expanded before use. If its contents
   are unexpandable you need to avoid expansion with `\detokenize`.
 
-
 # RELEASE NOTES FOR VERSION 3.11
 - `\printbiblist` now supports `driver` and `biblistfilter` options
   to change the defaults set by the biblistname.
@@ -327,7 +355,6 @@
 
 # RELEASE NOTES FOR VERSION 3.9
 ## Bug fix release
-- Biber 2.9 with a few bug fixes was also released. Biber 2.9 is not strictly required, but recommended.
 - Fix `\mkpagetotal`
 - Fix issue with refcontexts not appearing in some circumstances
 - **DEPRECATION NOTICE** The coming update to the ISO8601 standard
@@ -397,7 +424,6 @@ Biber version 2.8 is required for biblatex 3.8
   is `date+extradate`. Some backwards compatibility code is present,
   but developers should make sure their code works as expected.
 
-
 ## Date formatting
 - The `mergedate` output has been restored to its earlier form,
   it has also been extended to cover all EDTF date parts.
@@ -424,7 +450,7 @@ Biber version 2.8 is required for biblatex 3.8
   set members, the member data is used along with some labelling data
   injected from the set parent. This means that things like
   `\citeauthor{somesetmember}` now give the expected results.
-  **INCOMPATIBLE CHANGE: PLEASE NOTE** that this means that citing sets directly in default styles *not*
+  *PLEASE NOTE* that this means that citing sets directly in default styles *not*
   based on labels (`authoryear`, `authortitle`, `verbose` etc.) will result
   in blank citations as it is not envisaged that sets are useful in such
   styles.
