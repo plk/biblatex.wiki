@@ -1,4 +1,4 @@
-# RELEASE NOTES FOR VERSION 3.15 (UNRELEASED DEV VERSION)
+# NOTES FOR VERSION 3.15 (UNRELEASED DEV VERSION)
 - Fixed a long-standing issue with `\intitlepunct`.
   The old definition
   ```
