@@ -8,8 +8,9 @@
   - language tag defaults to, in order of precedence, if not specified:
     - language tag determined from `LANGID` field of entry
     - biber option `msslang`
+    - (biblatex defaults for `mslang` don't matter when reading the data as the document language and data language(s) are independent)
 - When writing .bbl:
-  - if form/lang of entry match form/lang of refcontext, omit form and land of entry
+  - form/lang are always explicit in the .bbl for multiscript entryfields
   - form/lang of refcontext inherit from global biblatex `msform`/`mslang` options values but can be overridden per-refcontext
   - global `mslang` option derives from document language setting (`\bbl@main@language` or `english`)
 
@@ -35,25 +36,25 @@ Lists (especially name lists) need an language tag specifier per list item. This
 
 ```
   AUTHOR                                     = {Пушкин, Александр and 徐冰},
-  AUTHOR+an:lantags                          = {1=ru-Cyrl;2=zh-Hant},
+  AUTHOR+an:lantags                          = {1="ru-Cyrl";2="zh-Hant"},
   AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an:langtags = {2=zh-Latn},
+  AUTHOR_transliteration_ru-Latn+an:langtags = {2="zh-Latn"},
   AUTHOR_transliteration_ru-Grek             = {Πούσκιν, Ἀλεξάντρ and Ξού, Μπίνγκ},
-  AUTHOR_transliteration_ru-Grek+an:langtags = {2=zh-Grek}
+  AUTHOR_transliteration_ru-Grek+an:langtags = {2="zh-Grek"}
 ```
 
 Annotations can be named and language tag annotations are named using the reserved annotation name `langtags`. The annotation BCP47 tags would override the field tag so:
 
 ```
   AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an:langtags = {2=zh-Latn}
+  AUTHOR_transliteration_ru-Latn+an:langtags = {2="zh-Latn"}
 ```
 
 Really means:
 
 ```
   AUTHOR_transliteration_ru-Latn             = {Pushkin, Aleksandr and Xu, Bing},
-  AUTHOR_transliteration_ru-Latn+an:langtags = {1=ru-Latn;2=zh-Latn},
+  AUTHOR_transliteration_ru-Latn+an:langtags = {1="ru-Latn";2="zh-Latn"},
 ```
 
 This way, we have complete information about how to format every part of a list. Normal  fields are a simpler case than this.
