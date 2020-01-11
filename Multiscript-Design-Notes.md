@@ -1,5 +1,5 @@
-# Availibility
-In the "experimental" folder on sourceforge forge for both biblatex and biber. Both at version 4.
+# Availability
+In the "experimental" folder on Sourceforge forge for both biblatex and biber. Both at version 4.
 
 # Outstanding Topics
 ## LANGID is an override for the language of the fields in an entry (at least when the biber "msstrict" is enabled). What to do about LANGIDOPTS field?
