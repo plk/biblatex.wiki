@@ -1,0 +1,33 @@
+# Name Changes
+
+| Type | Old name | New Name/Removed | File(s) | Version | Commit(s) | Comments |
+|--|--|--|--|--|--|--|
+| command | `\DeclareSortingScheme` | `\DeclareSortingTemplate` | `biblatex.sty` | 3.8 |
+| command | `\DeclareSortingNamekeyScheme` | `\DeclareSortingNamekeyTemplate`| `biblatex.sty` | 3.8 | |
+| option | `sortingnamekeyscheme` | `sortingnamekeytemplate`| `biblatex.sty` | 3.8 |
+| field | `extrayear` | `extradate`| `biblatex.sty` etc. | 3.8 | [`189d90db9dbe94dd08f47261e79df09e2a37c66a`](https://github.com/plk/biblatex/commit/189d90db9dbe94dd08f47261e79df09e2a37c66a)
+| bibmacro | `date+extrayear` | `date+extradate`| `authoryear*.bbx` | 3.8 | [`189d90db9dbe94dd08f47261e79df09e2a37c66a`](https://github.com/plk/biblatex/commit/189d90db9dbe94dd08f47261e79df09e2a37c66a)
+| bibmacro | `cite:extrayear` | `cite:extradate`| `authoryear*.cbx` | 3.8 | [`189d90db9dbe94dd08f47261e79df09e2a37c66a`](https://github.com/plk/biblatex/commit/189d90db9dbe94dd08f47261e79df09e2a37c66a)
+| bibmacro | `cite:labelyear+extrayear` | `cite:labeldate+extradate`| `authoryear*.cbx` | 3.8 | [`189d90db9dbe94dd08f47261e79df09e2a37c66a`](https://github.com/plk/biblatex/commit/189d90db9dbe94dd08f47261e79df09e2a37c66a), [`320f114d493ca7fa310c559c3a48b5912282fa22`](https://github.com/plk/biblatex/commit/320f114d493ca7fa310c559c3a48b5912282fa22)
+
+# Other Changes
+
+|Still relevant | Description | File(s) | Version | Commit(s) | Comments | 
+|--|--|--|--|--|--|
+|<ul><li>[x] </li></ul>|`@periodical` driver uses `volume+number+eid` instead of hard-coded `\printfield`s | `standard.bbx` | 3.8 | [`b08fb6d5`](https://github.com/plk/biblatex/commit/b08fb6d589c0556c53343d132b7c03711779b055) | <ul><li>Code patching the `@periodical` driver may need to be adjusted.</li><li>Styles that need different output for `volume`, `number` (and `eid`?) for `@article`s and `@periodical`s need to work around this.</li></ul>|
+|<ul><li>[x] </li></ul>| `postnote` fields use `\mknormrange` preprocessor ([#293](https://github.com/plk/biblatex/issues/293)) | `biblatex.def` | 3.11 | [`995570b3`](https://github.com/plk/biblatex/commit/995570b39529f74380a1d1eb5ed44489735cd7bd) | If no page prefix is desired `\DeclareFieldFormat{postnote}{\mknormrange{#1}}` would be the equivalent. |
+|<ul><li>[x] </li></ul>| `https` for arXiv links ([#699](https://github.com/plk/biblatex/issues/699)) | `biblatex.def` | 3.11 | [`b971d054`](https://github.com/plk/biblatex/commit/b971d054984e50eee967a80b2457a675dc8eca0f) |  |
+|<ul><li>[x] </li></ul>|`@unpublished` driver uses bibmacro `event+venue+date` and prints `type` ([#687](https://github.com/plk/biblatex/issues/687), [#688](https://github.com/plk/biblatex/pull/688)) | `standard.bbx` | 3.11 | [`6d497146`](https://github.com/plk/biblatex/commit/6d4971460e34f294418967f1d3669d78a9354509) [`e02d0e10`](https://github.com/plk/biblatex/commit/e02d0e10e8e4dad9cb78ae5e3843e78e26356e6c) [`5020f587`](https://github.com/plk/biblatex/commit/5020f5870d0eb445245360dc0930c6ba1e651b42) | <ul><li>Code patching the `@unpublished` driver may need to be adjusted.</li><li>If the fields are undesired for `@unpublished` (but present in the `.bib` file) they may have to be removed with a sourcemap.</li></ul>|
+|<ul><li>[x] </li></ul>|Added `begrelateddelim` to `related` bibmacro ([#694](https://github.com/plk/biblatex/issues/694)) | `standard.bbx` `biblatex.def` | 3.11 | [`5b0d29b3`](https://github.com/plk/biblatex/commit/5b0d29b325cc2f7a58e0bd745ba38f9ed5578ba3) |  Note also the switches to `\printunit` instead of `\printtext` for puntcuation. |
+|<ul><li>[x] </li></ul>| New test bibmacro `bbx:ifmergeddate` for `mergedate` behaviour ([#752](https://github.com/plk/biblatex/issues/752), [#810](https://github.com/plk/biblatex/pull/810)) | `authoryear.bbx` | 3.12 | [`a48ee48b`](https://github.com/plk/biblatex/commit/a48ee48b692f006ad1d2c0ac6d18fb9f617f1fb1) | The new code should not be a problem for existing styles, but they may not be able to make use of `bbx:ifmergedate` unless the code is modified to take it into account. |
+|<ul><li>[x] </li></ul>| Added `multiprenotedelim`/`multipostnotedelim` | `biblatex.def` | 3.13 | [`0b297666`](https://github.com/plk/biblatex/commit/0b297666ddca27e490f5b68247728e1a5a934b84) | Custom styles may want to make use of these new commands. |
+|<ul><li>[x] </li></ul>| Additional URL fine-tuning in `\biburlsetup` ([#850](https://github.com/plk/biblatex/issues/850))| `biblatex.def` | 3.13 | [`03579951`](https://github.com/plk/biblatex/commit/035799510c3975ee8000dcff5e774c05e2314cdd) | Code overwriting `\biburlsetup` may need to be adjusted to make use of the new stretchable spaces. |
+|<ul><li>[x] </li></ul>| Add `\mkbibcompletename` ([#853](https://github.com/plk/biblatex/issues/853))| `biblatex.def` | 3.13 | [`38544f7e`](https://github.com/plk/biblatex/commit/38544f7e2a25642a2f8f02725cea3be9f2b0a675) | `name:...` bibmacros may have to be adjusted to be able to use the new macros. |
+|<ul><li>[x] </li></ul>|Added `\expandafter`s to `related` `relateddelim` calls ([#856](https://github.com/plk/biblatex/issues/856)) | `standard.bbx` | 3.13 | [`5b0bb276`](https://github.com/plk/biblatex/commit/5b0bb276e9677d941b30e16df5f486cdcf3597ff) |  Note also the switches to `\printunit` instead of `\printtext` for puntcuation. |
+|<ul><li>[x] </li></ul>| Extended style options to per-type and per-entry scopes ([#875](https://github.com/plk/biblatex/issues/875)) | `*.bbx` | 3.13 | [`92c8cdeb`](https://github.com/plk/biblatex/commit/92c8cdeb33d3c89d287ad4321caf776b5d6c2a79) | This may cause issues if styles already define these options on a per-type or per-entry scope. |
+|<ul><li>[x] </li></ul>| Add `\printfield{doi}` to `@online` | `standard.bbx` | 3.13 | [`2f8ff953`](https://github.com/plk/biblatex/commit/2f8ff953a712a404f92f2e2ecdf8421eb5a60f4d) | <ul><li>Code patching the `@online` driver may need to be adjusted.</li><li>If the DOI is undesired for `@online` (but present in the `.bib` file) it may have to be removed with a sourcemap.</li></ul> |
+|<ul><li>[x] </li></ul>| Promote `@software` to aliased type | `standard.bbx` | 3.13 | [`95ca156e`](https://github.com/plk/biblatex/commit/95ca156e116e5d2c4b76b93b5e325367113fb166) | Change in custom styles is only needed if `@software` should look different from `@misc`. (But then it would have been wrong before.) |
+|<ul><li>[x] </li></ul>| Add `@dataset` driver | `standard.bbx` | 3.13 | [`d0a49cf5`](https://github.com/plk/biblatex/commit/d0a49cf5e6724aac79f278c3eb67f3fe2ca8be93) |  |
+
+
+**NB** The linked commits may not always show the full extent of the changes, so it is always recommended to check the relevant bits of the code in the current version of the files.
