@@ -82,6 +82,22 @@ For future reference it might be a good idea to track the development of the TeX
 
 As mentioned above, images of historic TeX live releases are kept at ftp://tug.org/texlive/historic/. Download the ISO of the version you would like to install, mount it and follow the installation procedure. After the installation is finished you should have a fully working TeX live installation on your system. You can use it either by setting up the PATH as necessary or (more awkwardly) by calling the binaries with full path names.
 
+### Using Overleaf
+
+The popular online LaTeX editor Overleaf recently added an option to switch between different TeX live versions for compilation of a project. The TeX live 2017 on the Overleaf servers appears to be a pretty good match to the current arXiv system (at least in terms of `biblatex` and Biber).
+
+In your Overleaf project go to the Menu (on the top left) and select "2017" under **TeX live version**. Make sure your project compiles without errors (and ideally without warnings) and that the output looks as desired.
+
+Then press the "Submit" button on the top right and find "arxiv.org". Download the `.zip`, which contains all required files for the arXiv submission.
+
+See also https://www.overleaf.com/learn/how-to/LaTeX_checklist_for_arXiv_submissions.
+
+[<img src="https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png" alt="Overleaf Menu" width="450"/>](https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png" alt="Overleaf Tex live version" width="450"/>](https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png)
+
+[<img src="https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png" alt="Overleaf Submit button" width="450"/>](https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png" alt="arXiv submission dialog" width="450"/>](https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png)
+
 
 # tl;dr
 
