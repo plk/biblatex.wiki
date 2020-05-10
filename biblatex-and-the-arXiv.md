@@ -92,11 +92,11 @@ Then press the "Submit" button on the top right and find "arxiv.org". Download t
 
 See also https://www.overleaf.com/learn/how-to/LaTeX_checklist_for_arXiv_submissions.
 
-[<img src="https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png" alt="Overleaf Menu" width="450"/>](https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png)
-[<img src="https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png" alt="Overleaf Tex live version" width="450"/>](https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png" alt="Overleaf Menu" width="420"/>](https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png" alt="Overleaf Tex live version" width="420"/>](https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png)
 
-[<img src="https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png" alt="Overleaf Submit button" width="450"/>](https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png)
-[<img src="https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png" alt="arXiv submission dialog" width="450"/>](https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png" alt="Overleaf Submit button" width="420"/>](https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png" alt="arXiv submission dialog" width="420"/>](https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png)
 
 
 # tl;dr
