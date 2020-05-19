@@ -90,13 +90,13 @@ In your Overleaf project go to the Menu (on the top left) and select "2017" unde
 
 Then press the "Submit" button on the top right and find "arxiv.org". Download the `.zip`, which contains all required files for the arXiv submission.
 
-See also https://www.overleaf.com/learn/how-to/LaTeX_checklist_for_arXiv_submissions.
+See also https://www.overleaf.com/learn/how-to/LaTeX_checklist_for_arXiv_submissions, https://www.overleaf.com/blog/new-feature-select-your-tex-live-compiler-version/ and https://www.overleaf.com/learn/how-to/Using_the_Overleaf_project_menu#texersion.
 
-[<img src="https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png" alt="Overleaf Menu" width="420"/>](https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png)
-[<img src="https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png" alt="Overleaf Tex live version" width="420"/>](https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png" alt="Overleaf Menu" width="800"/>](https://user-images.githubusercontent.com/6755835/81344387-f65da000-90b6-11ea-8d9a-35644d1cd0ce.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png" alt="Overleaf Tex live version" width="800"/>](https://user-images.githubusercontent.com/6755835/81344392-f8bffa00-90b6-11ea-917d-90ee9addaaea.png)
 
-[<img src="https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png" alt="Overleaf Submit button" width="420"/>](https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png)
-[<img src="https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png" alt="arXiv submission dialog" width="420"/>](https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png" alt="Overleaf Submit button" width="800"/>](https://user-images.githubusercontent.com/6755835/81344397-fb225400-90b6-11ea-99a5-7b248996470b.png)
+[<img src="https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png" alt="arXiv submission dialog" width="800"/>](https://user-images.githubusercontent.com/6755835/81344401-fc538100-90b6-11ea-91d1-1f5b5a6423dd.png)
 
 
 # tl;dr
