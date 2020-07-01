@@ -1,4 +1,5 @@
 # NOTES FOR VERSION 3.15 (UNRELEASED DEV VERSION)
+# RELEASE NOTES FOR VERSION 3.15
 - Fixed a long-standing issue with `\intitlepunct`.
   The old definition
   ```
@@ -127,6 +128,8 @@
 - Added `\mautocite` and `\Mautocite`.
 - Added `\NumsCheckSetup` and `\PagesCheckSetup` for finer control
   of the `\ifnumerals` and `\ifpages` checks.
+- Deprecate the starred `\DeclareDelimAlias*` in favour of
+  `\DeclareDelimAlias` with optional arguments.
 - **INCOMPATIBLE CHANGE**
   `biblatex` no longer falls back to English for unknown languages.
   Warnings will be triggered if undefined language strings or extras
@@ -167,6 +170,10 @@
   macros (which are defined via `\provide...` so that they will
   not overwrite existing definitions; in particular users can define
   those replacements before loading `biblatex`).
+- Deprecate `\ifkomabibtotoc` and `\ifkomabibtotocnumbered`.
+  With newer versions of KOMA-Script these tests are no longer used
+  and their implementation was always a bit shifty (they would only pick
+  up globally set options).
 
 # RELEASE NOTES FOR VERSION 3.14
 - biber from version 2.14 has extended, granular XDATA functionality to
