@@ -70,6 +70,10 @@ Historic TeX Live releases are available at ftp://tug.org/texlive/historic/. The
 
 You can install several versions of TeX Live on the same machine and maintain and use them separately. This is easily done by setting the PATH variable in a way to prefer the binaries from one of the installed TeX Live versions; see https://tex.stackexchange.com/q/150892/ and https://tex.stackexchange.com/q/6521/. MacTeX even includes a handy utility to switch between the versions without having to change the PATH manually. See http://www.tug.org/mactex/multipletexdistributions.html and https://tex.stackexchange.com/q/7295/.
 
+### Using a pre-packaged Docker image
+
+As an alternative to manually configuring multiple TeX Live versions on the same machine, you might want to use a Docker image containing the correct TeX Live version. One such image, with some instructions, can be found at https://hub.docker.com/r/makisyu/texlive-2016/.
+
 #### TeX Live on arXiv
 
 Stability and maintainability is an important requirement for the arXiv so it is not viable to deploy rolling package updates and yearly TeX Live updates on their system.  Currently (September 2018) the arXiv is running TeX Live 2016, but they did not install that version on their servers immediately when it came out in spring 2016, the deployment was completed in February 2017. It stands to reason that the package versions installed on the arXiv date to around winter 2016/17. See https://confluence.cornell.edu/display/arxivpub/2016+arXiv+Roadmap, https://tex.stackexchange.com/q/358831/. 
