@@ -1,4 +1,4 @@
-# RELEASE NOTES FOR VERSION 3.16 (UNRELEASED)
+# RELEASE NOTES FOR VERSION 3.16
 - Fixed an infinite loop caused by excessive aliasing of the `volcitepages`
   format.
   Reverted the alias `\DeclareFieldAlias{volcitepages}{postnote}`
