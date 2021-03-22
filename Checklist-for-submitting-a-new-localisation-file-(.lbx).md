@@ -78,4 +78,4 @@ Adding bibliography extras requires more in-depth knowledge of Biblatex's locali
 
 ## Testing
 
-You can test your `.lbx` file against [`03-localization-keys.tex`](https://github.com/plk/biblatex/blob/dev/doc/latex/biblatex/examples/03-localization-keys.tex). That file not only contains a short explanation for each bibstring, it also prints the entire contents of `biblatex-examples.bib` and thus shows many strings in action.
+You can test your `.lbx` file against [`03-localization-keys.tex`](https://github.com/plk/biblatex/blob/dev/doc/latex/biblatex/examples/03-localization-keys.tex). That file not only contains a short explanation for each bibstring, it also prints the entire contents of [`biblatex-examples.bib`](https://github.com/plk/biblatex/blob/dev/bibtex/bib/biblatex/biblatex-examples.bib) and thus shows many strings in action.
