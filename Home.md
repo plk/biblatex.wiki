@@ -1,4 +1,12 @@
 # RELEASE NOTES FOR VERSION 3.17 (UNRELEASED)
+- **INCOMPATIBLE CHANGE**
+  The behaviour of index-less granular xdata references to list fields has
+  changed. Before, a reference to an XDATA list field would select the
+  first element in the XDATA field list if no index was given but now this
+  will splice in all elements of the XDATA list field. To ensure the
+  previous behaviour, simply add "-1" (assuming the default value of "-"
+  for the biber 'xdatasep' option) to the end of all granaular list
+  XDATA references.
 - Added helper macros to enable calculations with non-ASCII numerals.
   This is necessary to properly support languages like Marathi.
   At the moment the 'translation' is very basic and uses a one-to-one
@@ -27,11 +35,23 @@
   Previously the definition was just `\addnbspace`, which meant the `.`
   would be treated as a period/full stop.
 - **CRITICAL CHANGE**
+  `biblatex` no longer writes tracking and refsection initialisation code
+  to aux files.
+  Instead the `\...cite` commands are redefined locally to do that on demand.
+  This should keep the auxiliary files much cleaner of `biblatex`
+  intervention.
+- **CRITICAL CHANGE**
   Generalised `season` date part to `yeardivision`. It can now also
   hold quarter, quadrimester, semestral or seasons with hemisphere
   designation.
   Helper macros have been renamed accordingly. Limited backwards
   compatibility is in place.
+- **(Possibly) CRITICAL CHANGE**
+  `\nocitecite` and friends no longer issue an explicit `\nocite`.
+  Since the commands are defined with `\DeclareCiteCommand`, they
+  already issue a normal cite request.
+  The additional `\nocite` from the loop code was superfluous
+  and would result in slightly instable `.bcf` files.
 
 # RELEASE NOTES FOR VERSION 3.16
 - Fixed an infinite loop caused by excessive aliasing of the `volcitepages`
