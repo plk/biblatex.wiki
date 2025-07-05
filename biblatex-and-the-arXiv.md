@@ -50,7 +50,7 @@ There are two major approaches: either upload the relevant parts of your local v
 
 ## Uploading the relevant parts of biblatex
 
-You'll need to include not only `biblatex.sty` but also the relevant `bbx` and `cbx` files, and so on. Luckily, [`latexmk`](http://personal.psu.edu/jcc8/software/latexmk-jcc/) will tell you which files are needed (with the `-deps` flag). [This Python script by Dougal Sutherland](https://github.com/dougalsutherland/arxiv-collector) attempts to make a `.tar.gz` containing your sources as well the needed parts of `biblatex` (and any other packages you want to include) that you can upload to the arXiv.
+You'll need to include not only `biblatex.sty` but also the relevant `bbx` and `cbx` files, and so on. Luckily, [`latexmk`](http://personal.psu.edu/jcc8/software/latexmk-jcc/) will tell you which files are needed (with the `-deps` flag). [This Python script by Danica Sutherland](https://github.com/dougalsutherland/arxiv-collector) attempts to make a `.tar.gz` containing your sources as well the needed parts of `biblatex` (and any other packages you want to include) that you can upload to the arXiv.
 
 ## Getting the right package versions
 
